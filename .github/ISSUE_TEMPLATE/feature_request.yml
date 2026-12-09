@@ -1,0 +1,33 @@
+name: Feature request
+description: Something you'd like Cooketario to do.
+labels: ["feature request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please search the open issues first. If someone asked already, add a thumbs-up to theirs: that's how I see what people want most.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's the problem?
+      description: What are you trying to do, and what gets in the way?
+      placeholder: "When I cook for a crowd, I..."
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would you like Cooketario to do?
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: How would you use it?
+      description: When, and how often?
+  - type: textarea
+    id: other-apps
+    attributes:
+      label: Seen it somewhere else?
+      description: Optional. Another app that does it well.

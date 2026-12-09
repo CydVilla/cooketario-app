@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Help with your account, sign-in or a purchase
+    url: https://cooketario.app/support
+    about: Write to support@cooketario.app. Please don't post account or purchase details here.
+  - name: A privacy question or a request about your data
+    url: https://cooketario.app/privacy
+    about: Write to privacy@cooketario.app.
+  - name: A security problem
+    url: https://github.com/CydVilla/cooketario-app/security/policy
+    about: Report it privately to support@cooketario.app, not in a public issue.
+  - name: A refund
+    url: https://reportaproblem.apple.com
+    about: Apple handles refunds for App Store purchases.

@@ -1,0 +1,90 @@
+name: Import problem
+description: A recipe came in wrong, or not at all.
+labels: ["import", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Issues here are public.** Never paste:
+        - links to private posts, or to anything you need to sign in to see;
+        - Cooketario share links (a cookbook, a shopping list or a recipe copy): anyone with one can open it;
+        - passwords, sign-in codes, email addresses or other personal details.
+
+        If the recipe is private, use **Help improve imports** on the import's review screen instead, or write to support@cooketario.app. That stays private.
+  - type: dropdown
+    id: source
+    attributes:
+      label: Where was the recipe from?
+      options:
+        - A recipe website
+        - TikTok
+        - Instagram
+        - YouTube
+        - Facebook
+        - Pinterest
+        - Screenshots
+        - A recipe card (photo or scan)
+        - A recording
+        - Pasted text
+        - A video file
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Public link
+      description: Only if anyone can open it without signing in. Leave empty otherwise.
+      placeholder: "https://"
+  - type: dropdown
+    id: result
+    attributes:
+      label: What came out?
+      options:
+        - Nothing, it didn't import
+        - Some parts were missing
+        - Some parts were wrong
+        - The wrong recipe or the wrong photo
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What was wrong or missing?
+      description: For example "the ingredients came in as one line" or "the steps are missing".
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: Cooketario version
+      description: On your iPhone, Settings → General → iPhone Storage → Cooketario.
+      placeholder: "1.0.1"
+    validations:
+      required: true
+  - type: input
+    id: ios-version
+    attributes:
+      label: iOS version
+      placeholder: "26.1"
+  - type: dropdown
+    id: language
+    attributes:
+      label: App language
+      options:
+        - English
+        - Português (Brasil)
+        - Español (Latinoamérica)
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots of the review screen
+      description: Optional. Check they show nothing private first.
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Before you post
+      options:
+        - label: This issue has no private links, sign-in details or personal information.
+          required: true
